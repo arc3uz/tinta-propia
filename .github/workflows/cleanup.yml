@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Limpiar artefactos de Actions
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           DAYS: ${{ github.event.inputs.days || '2' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
